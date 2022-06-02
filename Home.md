@@ -40,7 +40,7 @@ when, you can see how much memory or I/O is performed.
 With this information you can start to identify bottlenecks in your processes
 so that you can begin to make improvements.
 
-# Environment variables:
+# Environment variables
 
 You probably want to set and export these once and not touch them.  Changing these values will change the number of columns and position of the data being collected, which will make the CSV file very difficult to parse.
 
