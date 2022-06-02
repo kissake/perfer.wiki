@@ -48,5 +48,5 @@ You probably want to set and export these once and not touch them.  Changing the
 * `PERFERENVIRON` - A colon-separated list of environment variables to record for each execution.  
 * `PERFERCWD` - Set to any value (e.g. TRUE) if you want to record the current working directory for each command execution.
 * `PERFERCMD` - Set to any value (e.g. TRUE) if you want to record the command being executed and its arguments.
-* 'PERFERDEBUG' - Set to any value (e.g. 1) if you want a bunch of garbage to be sent to stderr with each execution.  I do not recommend.
+* `PERFERDEBUG` - Set to any value (e.g. 1) if you want a bunch of garbage to be sent to stderr with each execution.  I do not recommend.
 
